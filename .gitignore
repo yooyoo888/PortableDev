@@ -1,0 +1,9 @@
+# toolchain: distributed as a GitHub Release asset, installed by setup.bat
+/tools/
+/cache/
+
+# build output
+workspace/**/*.exe
+__pycache__/
+*.zip
+*.part
