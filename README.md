@@ -8,10 +8,15 @@ Windows 10/11 可攜式 C++ / Python 開發環境，不需要安裝、也不寫�
 | Python (python-build-standalone) | 3.9.18 |
 | VS Code (Portable Mode) | 1.149.0 |
 
+## 下載
+
+* **git**：`git clone https://github.com/yooyoo888/PortableDev.git D:\PortableDev` (見下方「學生使用方式」)
+* **Google Drive**：https://drive.google.com/drive/folders/1ChvTc1-falxnid6hLQgQ6kFbwreCcF_y?usp=drive_link
+
 ## 學生使用方式
 
 ```bat
-git clone <repo 網址> D:\PortableDev
+git clone https://github.com/yooyoo888/PortableDev.git D:\PortableDev
 ```
 
 接著雙擊 `D:\PortableDev\launch.bat`，就會完成：
